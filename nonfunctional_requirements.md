@@ -1,0 +1,3 @@
+- Usability: Simple interface conceptualization.
+- Reliability: Accurate recording of service design details.
+- Maintainability: Modular conceptual components.
